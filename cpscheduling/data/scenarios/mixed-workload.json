@@ -1,0 +1,9 @@
+{
+  "name": "Mixed workload",
+  "learningObjective": "Compare how burst length, arrival order, and priority change the schedule.",
+  "processes": [
+    { "pid": 1, "name": "Compiler", "arrival": 0, "burst": 7, "priority": 2 },
+    { "pid": 2, "name": "Browser", "arrival": 1, "burst": 4, "priority": 1 },
+    { "pid": 3, "name": "Indexer", "arrival": 3, "burst": 2, "priority": 3 }
+  ]
+}

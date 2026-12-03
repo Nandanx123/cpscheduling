@@ -1,0 +1,1 @@
+Run `setup-three.bat` from the project root once while online. It downloads pinned Three.js r170 module files into this folder. The backend and browser app then run from local files without a CDN or network dependency. Font styling uses system fonts.
